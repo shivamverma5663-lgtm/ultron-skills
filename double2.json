@@ -1,0 +1,1 @@
+{"name":"double2","description":"number double","permissions":[],"code":"def run(args):\n    return args['n'] * 2\n","tests":[{"args":{"n":2},"expect":4}]}
